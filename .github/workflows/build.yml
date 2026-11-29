@@ -34,6 +34,7 @@ jobs:
         with:
           name: TheWindow-${{ github.run_number }}
           path: TheWindow-${{ github.run_number }}.apk
+          retention-days: 3
 
       - name: Publicera som release (lätt att ladda ner på mobilen)
         uses: softprops/action-gh-release@v2
